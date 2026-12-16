@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSMIC SENTINEL | System Monitor</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.plot.ly/plotly-3.0.1.min.js"></script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <div>
+                    <h2>COSMIC</h2>
+                    <span>SENTINEL</span>
+                </div>
+            </div>
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav>
+                <a href="#" class="nav-item active">◈ Overview</a>
+                <a href="#monitoring" class="nav-item">⌁ Live Monitoring</a>
+                <a href="#anomalies" class="nav-item">⌘ Anomaly Detection</a>
+                <a href="#processes" class="nav-item">▤ Process Monitor</a>
+                <a href="#logs" class="nav-item">◷ Activity Logs</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="connection-status">
+                    <span class="status-dot"></span>
+                    <span>Backend Connected</span>
+                </div>
+                <p>Version 1.0.0</p>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">SYSTEM OVERVIEW</p>
+                    <h1>Command Center</h1>
+                </div>
+
+                <div class="system-info">
+                    <span class="status-dot"></span>
+                    SYSTEM ONLINE
+                </div>
+            </header>
+
+
+            <!-- METRIC CARDS -->
+            <section class="metrics-grid">
+
+                <div class="metric-card">
+                    <p>CPU UTILIZATION</p>
+                    <h2 id="cpu-value">--%</h2>
+                    <span>Processor Usage</span>
+                </div>
+
+                <div class="metric-card">
+                    <p>MEMORY UTILIZATION</p>
+                    <h2 id="memory-value">--%</h2>
+                    <span>RAM Usage</span>
+                </div>
+
+                <div class="metric-card">
+                    <p>NETWORK UPLOAD</p>
+                    <h2 id="upload-value">--</h2>
+                    <span>Upload Speed</span>
+                </div>
+
+                <div class="metric-card">
+                    <p>NETWORK DOWNLOAD</p>
+                    <h2 id="download-value">--</h2>
+                    <span>Download Speed</span>
+                </div>
+
+            </section>
+
+
+            <!-- LIVE MONITORING -->
+            <section class="panel" id="monitoring">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">REAL-TIME ANALYTICS</p>
+                        <h2>Live System Monitoring</h2>
+                    </div>
+                    <span class="live-label">● LIVE</span>
+                </div>
+
+                <div id="telemetry-chart"></div>
+
+            </section>
+
+
+            <!-- ANOMALY DETECTION -->
+            <section class="panel" id="anomalies">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">THREAT INTELLIGENCE</p>
+                        <h2>Anomaly Detection</h2>
+                    </div>
+                </div>
+
+                <div class="anomaly-status" id="anomaly-status">
+                    Waiting for detection data...
+                </div>
+
+            </section>
+
+
+            <!-- PROCESS MONITOR -->
+            <section class="panel" id="processes">
+                <p class="eyebrow">SYSTEM PROCESSES</p>
+                <h2>Process Monitor</h2>
+                <p class="placeholder">
+                    Process monitoring data will appear here.
+                </p>
+            </section>
+
+
+            <!-- ACTIVITY LOGS -->
+            <section class="panel" id="logs">
+                <p class="eyebrow">EVENT HISTORY</p>
+                <h2>Activity Logs</h2>
+                <p class="placeholder">
+                    Historical anomaly events will appear here.
+                </p>
+            </section>
+
+            <footer>
+                COSMIC SENTINEL © 2026 | Intelligent System Monitoring
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+    <script src="js/radar.js"></script>
+
+</body>
+</html>
